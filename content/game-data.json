@@ -1,0 +1,149 @@
+{
+ "cards": [
+  {
+   "hi": "गर्भनिरोधक अपनाने से बाँझपन हो जाता है।",
+   "en": "Using contraception makes you infertile.",
+   "ans": false,
+   "whi": "गर्भनिरोधक साधन के इस्तेमाल से बाँझपन नहीं होता। अस्थायी साधन बंद करने पर माँ बनने की क्षमता लौट आती है।",
+   "wen": "Contraception does not cause infertility. Fertility returns once a temporary method is stopped.",
+   "id": "infertility"
+  },
+  {
+   "hi": "IUCD/कॉपर-टी शरीर में घूमकर कहीं और चली जाती है।",
+   "en": "An IUCD/Copper T can move around inside the body.",
+   "ans": false,
+   "whi": "IUCD/कॉपर-टी गर्भाशय में अपनी जगह पर ही रहती है।",
+   "wen": "An IUCD/Copper T stays in its place inside the uterus.",
+   "id": "iucd_moves"
+  },
+  {
+   "hi": "एक बार के संबंध से भी गर्भ ठहर सकता है।",
+   "en": "You can get pregnant from even a single occurrence of sexual intercourse.",
+   "ans": true,
+   "whi": "यह सच है कि एक बार के संबंध से भी गर्भ ठहर सकता है। इसलिए हर बार सुरक्षित साधन का उपयोग ज़रूरी है।",
+   "wen": "It is true that even a single occurrence of intercourse can lead to pregnancy. That is why using a safe method every time matters.",
+   "id": "single_intercourse"
+  },
+  {
+   "hi": "छाया गोली में हॉर्मोन नहीं होता।",
+   "en": "The Chhaya pill has no hormones.",
+   "ans": true,
+   "whi": "छाया हॉर्मोन-रहित गोली है। इसे शुरू के 3 महीने सप्ताह में 2 दिन और उसके बाद सप्ताह में एक दिन लेना होता है।",
+   "wen": "Chhaya is a hormone-free pill. It is taken on 2 days a week for the first 3 months, and on 1 day a week after that.",
+   "id": "chhaya_hormone_free"
+  },
+  {
+   "hi": "अंतरा सुई एक बार लगवाने पर 5 साल चलती है।",
+   "en": "One Antara injection works for 5 years.",
+   "ans": false,
+   "whi": "अंतरा 3 महीने तक असर करती है। हर 3 महीने में सुई का नया डोज़ लगता है।",
+   "wen": "Antara works for 3 months. A new dose is due every 3 months.",
+   "id": "antara_5_years"
+  },
+  {
+   "hi": "आपातकालीन गोली से गर्भपात होता है।",
+   "en": "The emergency pill causes an abortion.",
+   "ans": false,
+   "whi": "आपातकालीन गोली गर्भ ठहरने से पहले ही काम करती है। ठहरे हुए गर्भ पर इसका असर नहीं होता।",
+   "wen": "The emergency pill works before a pregnancy begins. It has no effect on an existing pregnancy.",
+   "id": "ec_abortion"
+  },
+  {
+   "hi": "कंडोम अनचाहे गर्भ और यौन संक्रमण, दोनों से बचाता है।",
+   "en": "A condom protects against both pregnancy and sexual infections.",
+   "ans": true,
+   "whi": "कंडोम अकेला साधन है जो अनचाहे गर्भ और यौन संक्रमण, दोनों से बचाता है।",
+   "wen": "The condom is the only method that protects against both unwanted pregnancy and sexual infections.",
+   "id": "condom_dual_protection"
+  },
+  {
+   "hi": "गर्भनिरोधक गोलियाँ पेट में जमा होकर घाव बना देती हैं।",
+   "en": "Contraceptive pills collect in the stomach and cause sores.",
+   "ans": false,
+   "whi": "गोलियाँ पच जाती हैं और शरीर से बाहर निकल जाती हैं। ये पेट में जमा होकर घाव नहीं बनातीं।",
+   "wen": "Pills are digested and leave the body. They do not collect in the stomach or cause sores.",
+   "id": "pills_stomach_ulcers"
+  },
+  {
+   "hi": "IUCD/कॉपर-टी निकलवाने के बाद महिला फिर से माँ बन सकती है।",
+   "en": "A woman can become a mother again after her IUCD/Copper T is removed.",
+   "ans": true,
+   "whi": "IUCD/कॉपर-टी निकलवाने के तुरंत बाद माँ बनने की क्षमता लौट आती है।",
+   "wen": "Fertility returns right after an IUCD/Copper T is removed.",
+   "id": "iucd_fertility_returns"
+  },
+  {
+   "hi": "\"सुरक्षित दिन\" गिनना गर्भ रोकने का पक्का तरीका है।",
+   "en": "Counting \"safe days\" is a sure way to prevent pregnancy.",
+   "ans": false,
+   "whi": "दिन गिनने में आसानी से ग़लती हो सकती है, इसलिए यह गर्भधारण रोकने का पक्का तरीका नहीं है। आधुनिक साधन कहीं ज़्यादा भरोसेमंद हैं।",
+   "wen": "Mistakes in counting days are easy, so it is not a sure way to prevent pregnancy. Modern methods are far more reliable.",
+   "id": "safe_days_reliable"
+  },
+  {
+   "hi": "गर्भनिरोधक साधन सरकारी स्वास्थ्य केंद्रों पर मुफ़्त मिलते हैं।",
+   "en": "Contraceptive methods are free at government health centres.",
+   "ans": true,
+   "whi": "अंतरा, छाया, माला-एन, IUCD/कॉपर-टी और कंडोम सरकारी स्वास्थ्य केंद्रों पर मुफ़्त में उपलब्ध हैं।",
+   "wen": "Antara, Chhaya, Mala-N, IUCD/Copper T and condoms are all available free at government health facilities.",
+   "id": "free_at_govt"
+  },
+  {
+   "hi": "माला-एन गोली से मोटापा हो जाता है।",
+   "en": "The Mala-N pill makes you fat.",
+   "ans": false,
+   "whi": "माला-एन गोली से कुछ महिलाओं का थोड़ा वज़न बढ़ सकता है, पर यह मोटापा नहीं है।",
+   "wen": "Some women may gain a little weight on the Mala-N pill, but it is not obesity.",
+   "id": "mala_n_weight"
+  }
+ ],
+ "bands": [
+  {
+   "min": 80,
+   "bhi": "सच की पारखी",
+   "ben": "Fact Expert",
+   "mhi": "शाबाश! सुनी-सुनाई बातें आपको भटका नहीं सकतीं।",
+   "men": "Well done! Myths can't fool you."
+  },
+  {
+   "min": 50,
+   "bhi": "समझदार",
+   "ben": "Well informed",
+   "mhi": "बहुत अच्छे! कुछ बातें और जान लें, फिर आप सच की पारखी हैं।",
+   "men": "Nearly there! A few more facts and you're a Fact Expert."
+  },
+  {
+   "min": 0,
+   "bhi": "जानकार",
+   "ben": "Good learner",
+   "mhi": "अच्छी शुरुआत! सही जानकारी पढ़ें और फिर से खेलें।",
+   "men": "A good start! Read the facts and play again."
+  }
+ ],
+ "intro": {
+  "hi": "हर कार्ड पर एक बात है जो लोग अक्सर कहते हैं। बताइए, यह सच है या सुनी-सुनाई?",
+  "en": "Each card shows something people often say. Is it a myth or a fact?"
+ },
+ "next": [
+  {
+   "hi": "भ्रम और सच: सब पढ़ें",
+   "en": "Read all myths and facts",
+   "href": "/sach-aur-mithak"
+  },
+  {
+   "hi": "क्या सेफ़ डेज़ भरोसेमंद हैं?",
+   "en": "Are safe days reliable?",
+   "href": "/garbhnirodh-ke-saadhan/paramparik-tarike"
+  },
+  {
+   "hi": "साधनों की तुलना करें",
+   "en": "Compare methods",
+   "href": "/saadhan-tulna"
+  },
+  {
+   "hi": "सखी से बात करें: 1800 202 5862",
+   "en": "Talk to Sakhi: 1800 202 5862",
+   "href": "tel:18002025862"
+  }
+ ]
+}

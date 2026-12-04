@@ -1,0 +1,53 @@
+/* Cookie banner + settings panel — same visual language as vikalp.css (hard borders, offset shadow) */
+.ckb{position:fixed;left:12px;right:12px;bottom:12px;z-index:120;max-width:680px;margin:0 auto;background:var(--surf);color:var(--ink);border:var(--ln);box-shadow:6px 6px 0 var(--sh);padding:16px 18px;font-size:15px;line-height:1.45;max-height:calc(100vh - 24px);overflow:auto}
+.ckb h2,.ckp h2{font-size:18px;font-weight:800;margin-bottom:6px}
+.ckb p{color:var(--muted)}
+.ckb a,.ckp .ckl a{color:var(--m);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.ckr{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.ckr .btn{width:auto;margin:0;padding:9px 16px;font-size:15px;grid-column:auto;box-shadow:3px 3px 0 var(--sh)}
+.ckr .btn.ghost{background:var(--surf);color:var(--ink)}
+.ckr .btn.link{border-color:transparent;box-shadow:none;text-decoration:underline;text-underline-offset:3px;padding-left:6px;padding-right:6px}
+.ckm{position:fixed;inset:0;z-index:130;background:#150c11a6;display:flex;align-items:center;justify-content:center;padding:12px}
+.ckp{position:relative;width:100%;max-width:560px;max-height:calc(100vh - 24px);overflow:auto;background:var(--surf);color:var(--ink);border:var(--ln);box-shadow:6px 6px 0 var(--sh);padding:20px 20px 16px;font-size:15px;line-height:1.45}
+.ckp .cki{color:var(--muted);margin-bottom:12px;padding-right:28px}
+.ckp ul{list-style:none;display:grid;gap:10px}
+.ckp li{border:1.5px solid var(--hair);border-left:4px solid var(--sf);padding:10px 12px}
+.ckp li p{color:var(--muted);font-size:14px;margin-top:4px}
+.ckx{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.cksw{display:flex;align-items:center;gap:10px;cursor:pointer}
+.ckt{flex:1;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.ckt b{font-weight:800;font-size:16px}
+.ckt em{font-style:normal;font-size:12px;font-weight:800;background:var(--hair);padding:1px 6px}
+.cksw input{position:absolute;opacity:0;width:1px;height:1px}
+.cks{flex:0 0 46px;height:26px;border:1.5px solid var(--line);background:var(--hair);position:relative;transition:background .15s}
+.cks:after{content:"";position:absolute;top:3px;left:3px;width:17px;height:17px;background:var(--surf);border:1.5px solid var(--line);transition:transform .15s}
+.cksw input:checked+.cks{background:var(--m)}
+.cksw input:checked+.cks:after{transform:translateX(19px)}
+.cksw input:disabled+.cks{opacity:.6;cursor:default}
+.cksw input:focus-visible+.cks{outline:3px solid var(--sf);outline-offset:2px}
+.ckp .ckl{margin-top:10px;font-size:14px}
+@media(max-width:760px){.ckb{bottom:70px;max-height:calc(100vh - 90px)}.ckr .btn{flex:1 1 auto}}
+body.gm .ckb{bottom:12px}
+@media print{.ckb,.ckm{display:none!important}}
+
+/* Privacy policy (legal text) */
+.legal .sec ul{margin:0 0 14px 1.2em;display:grid;gap:6px}
+.legal .sec li{font-size:clamp(16px,1.2vw,18px);padding-left:2px}
+.legal .sec li::marker{color:var(--m)}
+.legal .sec h3{font-weight:800;font-size:clamp(17px,1.3vw,19px);margin:14px 0 6px}
+.legal .sec a{color:var(--m);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+mark.ph{background:var(--mu);color:var(--onb);padding:0 4px}
+
+/* CMS preview bar (signed-in editors only) */
+.pvbar{position:sticky;top:0;z-index:200;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;background:#FFDB58;color:#2b1a22;border-bottom:2px solid #2b1a22;padding:8px 14px;font-size:14px;font-weight:600}
+.pvbar b{background:#2b1a22;color:#fff;padding:1px 8px;text-transform:uppercase;font-size:12px;letter-spacing:.05em}
+.pvbar a{text-decoration:underline;font-weight:800}
+.pvbar+.skip+header,.pvbar~header{top:0}
+
+/* CMS articles */
+.post .pmeta{color:var(--muted);font-size:14px;font-weight:700;margin-bottom:2px}
+.post .rvw{color:var(--muted);font-size:14px;margin-bottom:16px}
+.post .sec ul,.post .sec ol{margin:0 0 14px 1.2em;display:grid;gap:6px}
+.post .sec li{font-size:clamp(16px,1.2vw,18px)}
+.post .sec h3{font-weight:800;font-size:clamp(17px,1.3vw,19px);margin:14px 0 6px}
+.post .sec a:not(.ns){color:var(--m);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pill2.pimg img{width:100%;height:auto;max-height:340px;object-fit:cover;border:var(--ln);box-shadow:6px 6px 0 var(--sh);display:block}

@@ -1,0 +1,29 @@
+{
+  "name": "vikalp-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vikalp Phase II website (Ipas Development Foundation) — Next.js frontend, analytics and admin backend",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google-analytics/data": "^5.2.0",
+    "cheerio": "^1.2.0",
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,5 @@
+/* Fixes on top of the approved vikalp.css (kept unchanged). */
+
+/* Header overflowed by up to 15px between 421px and 437px wide (e.g. iPhone 14/15 Pro Max, Plus):
+   the phone number in the call button only hid below 421px. Extend that rule to 440px. */
+@media(max-width:440px){.callb b{display:none}.hd{gap:7px}.lg a{padding:0 7px}.thm{width:34px;flex-basis:34px}}

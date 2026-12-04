@@ -1,0 +1,1402 @@
+[
+ {
+  "route": "/",
+  "key": "home",
+  "no": "1",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "प्रेगनेंसी कैसे रोकें? Pregnancy kaise roke | विकल्प",
+   "en": "How to prevent pregnancy | Vikalp"
+  },
+  "description": {
+   "hi": "प्रेगनेंसी कैसे रोकें? अंतरा, छाया, माला-एन, IUCD/कॉपर-टी और कंडोम की सही जानकारी, आसान हिंदी में। सभी साधन सरकारी केंद्रों पर मुफ़्त।",
+   "en": "How to prevent pregnancy: simple, accurate information on Antara, Chhaya, Mala-N, IUCD/Copper T and condoms. All free at government centres."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "name": "Vikalp",
+     "telephone": "+91-1800-202-5862"
+    },
+    {
+     "@type": "WebSite",
+     "name": "Vikalp",
+     "inLanguage": "hi"
+    }
+   ]
+  }
+ },
+ {
+  "route": "/pehle-bachche-mein-deri",
+  "key": "pehle-bachche-mein-deri",
+  "no": "2",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "शादी के बाद पहला बच्चा कब? नए दंपति के लिए गर्भनिरोध",
+   "en": "Contraception for newly married couples | Vikalp"
+  },
+  "description": {
+   "hi": "शादी के बाद पहला बच्चा कब? पहली प्रेगनेंसी के लिए महिला की उम्र कम से कम 20 वर्ष हो। नए दंपति के लिए सही गर्भनिरोधक साधन, सरकारी केंद्रों पर मुफ़्त।",
+   "en": "First child after marriage? The woman should be at least 20 for her first pregnancy. Contraception for newly married couples, free at government facilities."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "शादी के बाद पहला बच्चा कब? नए दंपति के लिए गर्भनिरोध",
+     "description": "शादी के बाद पहला बच्चा कब? पहली प्रेगनेंसी के लिए महिला की उम्र कम से कम 20 वर्ष हो। नए दंपति के लिए सही गर्भनिरोधक साधन, सरकारी केंद्रों पर मुफ़्त।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "शादी के कितने समय बाद बच्चा होना चाहिए?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "पहली बार गर्भधारण के लिए महिला की उम्र कम से कम 20 वर्ष होनी चाहिए।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या नवविवाहित महिला अंतरा ले सकती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, अगर वह फ़िलहाल बच्चा नहीं चाहती तो अंतरा एक अच्छा विकल्प है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "अगर परिवार जल्दी बच्चे का दबाव डाले तो?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\"पति-पत्नी के लिए\" पेज पढ़ें, या सखी हेल्पलाइन पर बात करें।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/bachchon-mein-antar",
+  "key": "bachchon-mein-antar",
+  "no": "3",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "परिवार नियोजन के लाभ: दो बच्चों में अंतर कितना?",
+   "en": "Benefits of family planning: spacing children | Vikalp"
+  },
+  "description": {
+   "hi": "परिवार नियोजन के लाभ जानें: दो बच्चों में कम से कम 3 साल का अंतर माँ और बच्चे दोनों के लिए अच्छा है। अंतर रखने के साधन।",
+   "en": "The benefits of family planning: why a gap of at least 3 years between children is good for mother and child, and the methods for spacing."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "परिवार नियोजन के लाभ: दो बच्चों में अंतर कितना?",
+     "description": "परिवार नियोजन के लाभ जानें: दो बच्चों में कम से कम 3 साल का अंतर माँ और बच्चे दोनों के लिए अच्छा है। अंतर रखने के साधन।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "दो बच्चों के बीच कितना अंतर होना चाहिए?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "कम से कम 3 साल।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या छोटे बच्चे की माँ अंतरा ले सकती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, डिलीवरी के 6 हफ़्ते बाद अंतरा इंजेक्शन लगवाया जा सकता है, और इससे दूध पर असर नहीं होता।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या डिलीवरी के तुरंत बाद IUCD/कॉपर-टी लगवा सकते हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, \"डिलीवरी के बाद\" पेज पढ़ें।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/bachchon-mein-antar/delivery-ke-baad",
+  "key": "bachchon-mein-antar__delivery-ke-baad",
+  "no": "3.1",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "डिलीवरी के बाद प्रेगनेंसी कैसे रोकें? | विकल्प",
+   "en": "How to prevent pregnancy after delivery | Vikalp"
+  },
+  "description": {
+   "hi": "डिलीवरी के बाद प्रेगनेंसी कैसे रोकें: IUCD/कॉपर-टी 48 घंटे के अंदर, छाया तुरंत, अंतरा 6 हफ़्ते बाद। दूध पिलाते समय सुरक्षित साधन।",
+   "en": "Preventing pregnancy after delivery: IUCD/Copper T within 48 hours, Chhaya straight away, Antara after 6 weeks. Methods that are safe while breastfeeding."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "डिलीवरी के बाद प्रेगनेंसी कैसे रोकें? | विकल्प",
+     "description": "डिलीवरी के बाद प्रेगनेंसी कैसे रोकें: IUCD/कॉपर-टी 48 घंटे के अंदर, छाया तुरंत, अंतरा 6 हफ़्ते बाद। दूध पिलाते समय सुरक्षित साधन।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या दूध पिलाते समय छाया ले सकते हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, यह हॉर्मोन-रहित है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "ऑपरेशन (सिज़ेरियन) से डिलीवरी हुई हो तो?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IUCD/कॉपर-टी ऑपरेशन के समय भी लगाई जा सकती है; सेवा प्रदाता से पूछें।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "माहवारी नहीं आई तो क्या गर्भ ठहर सकता है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, इसलिए पहले से साधन शुरू करें।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan",
+  "key": "garbhnirodh-ke-saadhan",
+  "no": "4",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "प्रेगनेंसी रोकने के उपाय: सभी साधन और उनका असर",
+   "en": "All contraceptive methods and how well they work | Vikalp"
+  },
+  "description": {
+   "hi": "प्रेगनेंसी रोकने के उपाय और तरीके: अंतरा, छाया, माला-एन, IUCD/कॉपर-टी, कंडोम। कौन सा कितना असरदार, चार्ट के साथ। सरकारी केंद्रों पर मुफ़्त।",
+   "en": "Every way to prevent pregnancy, including long-acting reversible contraception (IUCD/Copper T, Antara), with an effectiveness chart. All free."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "प्रेगनेंसी रोकने के उपाय: सभी साधन और उनका असर",
+     "description": "प्रेगनेंसी रोकने के उपाय और तरीके: अंतरा, छाया, माला-एन, IUCD/कॉपर-टी, कंडोम। कौन सा कितना असरदार, चार्ट के साथ। सरकारी केंद्रों पर मुफ़्त।",
+     "inLanguage": "hi"
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/antara",
+  "key": "garbhnirodh-ke-saadhan__antara",
+  "no": "4.1",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "अंतरा गर्भनिरोधक इंजेक्शन: कीमत और लगवाने का समय",
+   "en": "Antara injection for contraception: price, use | Vikalp"
+  },
+  "description": {
+   "hi": "अंतरा गर्भनिरोधक इंजेक्शन हर 3 महीने में। कब लगवाएँ, कीमत, सामान्य बदलाव, और सरकारी केंद्रों पर मुफ़्त।",
+   "en": "The Antara injection for contraception, given every 3 months: when to start, price, normal changes, and free at government centres."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "अंतरा गर्भनिरोधक इंजेक्शन: कीमत और लगवाने का समय",
+     "description": "अंतरा गर्भनिरोधक इंजेक्शन हर 3 महीने में। कब लगवाएँ, कीमत, सामान्य बदलाव, और सरकारी केंद्रों पर मुफ़्त।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या अंतरा से माहवारी रुक जाती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "कुछ महिलाओं में; यह सामान्य है और सुई बंद करने पर लौट आती है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या थायराइड की मरीज़ अंतरा ले सकती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या 6 डोज़ के बाद बंद करनी चाहिए?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, जब तक गर्भनिरोध चाहिए, ले सकती हैं।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/chhaya",
+  "key": "garbhnirodh-ke-saadhan__chhaya",
+  "no": "4.2",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "छाया गर्भ निरोधक गोली: हॉर्मोन-रहित, हफ़्ते में एक",
+   "en": "Chhaya: hormone-free contraceptive pill | Vikalp"
+  },
+  "description": {
+   "hi": "छाया गर्भ निरोधक गोली बिना हॉर्मोन की है, हफ़्ते में एक बार। कैसे लें, गोली भूलें तो क्या करें।",
+   "en": "Chhaya is a hormone-free contraceptive pill taken once a week. How to take it, what to do if you miss one, "
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "छाया गर्भ निरोधक गोली: हॉर्मोन-रहित, हफ़्ते में एक",
+     "description": "छाया गर्भ निरोधक गोली बिना हॉर्मोन की है, हफ़्ते में एक बार। कैसे लें, गोली भूलें तो क्या करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या छाया माला-एन से कमज़ोर है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, दोनों असरदार हैं।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या दूध पिलाते समय ले सकती हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या इसके साइड इफ़ेक्ट हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "बहुत कम, जैसे माहवारी में थोड़ा बदलाव।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/mala-n",
+  "key": "garbhnirodh-ke-saadhan__mala-n",
+  "no": "4.3",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "माला-एन: गर्भ निरोधक गोली के नाम, कीमत और तरीका",
+   "en": "Mala-N contraceptive pill: how to take it | Vikalp"
+  },
+  "description": {
+   "hi": "माला-एन रोज़ की गर्भ निरोधक गोली है। गोलियों के नाम, कीमत, लेने का तरीका और गोली भूल जाएँ तो क्या करें। सरकारी केंद्रों पर मुफ़्त।",
+   "en": "Mala-N is a daily contraceptive pill. Pill names, price, how to take it and what to do if you miss one. Free at government centres."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "माला-एन: गर्भ निरोधक गोली के नाम, कीमत और तरीका",
+     "description": "माला-एन रोज़ की गर्भ निरोधक गोली है। गोलियों के नाम, कीमत, लेने का तरीका और गोली भूल जाएँ तो क्या करें। सरकारी केंद्रों पर मुफ़्त।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या माला-एन से बच्चेदानी ख़राब होती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या थायराइड की मरीज़ ले सकती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "काली गोलियाँ किसलिए हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ये आयरन की हैं; इन्हें भी रोज़ लें ताकि आदत बनी रहे।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/copper-t",
+  "key": "garbhnirodh-ke-saadhan__copper-t",
+  "no": "4.4",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "IUCD/कॉपर-टी: उपयोग, प्रकार, फ़ायदे और कीमत | विकल्प",
+   "en": "IUCD/Copper T: uses, types, benefits and price | Vikalp"
+  },
+  "description": {
+   "hi": "कॉपर-टी 380A (10 साल) और 375 (5 साल): उपयोग, लगवाने के फ़ायदे, कब लगवाएँ और कीमत। सरकारी अस्पताल में मुफ़्त।",
+   "en": "Copper T 380A (10 years) and 375 (5 years): uses, benefits, when to get one, and price. Free at government hospitals."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "IUCD/कॉपर-टी: उपयोग, प्रकार, फ़ायदे और कीमत | विकल्प",
+     "description": "कॉपर-टी 380A (10 साल) और 375 (5 साल): उपयोग, लगवाने के फ़ायदे, कब लगवाएँ और कीमत। सरकारी अस्पताल में मुफ़्त।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या IUCD/कॉपर-टी शरीर में घूम जाती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, यह गर्भाशय में ही रहती है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या इससे पति को चोट लगती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, संबंध के समय यह महसूस नहीं होती।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या इससे वज़न या सफ़ेद पानी बढ़ता है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। सफ़ेद पानी का कारण कुछ और हो सकता है, इसकी डॉक्टर से जाँच करवाएँ।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/condom",
+  "key": "garbhnirodh-ke-saadhan__condom",
+  "no": "4.5",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "सरकारी मुफ़्त कंडोम कहाँ मिलें, सही इस्तेमाल | विकल्प",
+   "en": "Free government condoms and how to use them | Vikalp"
+  },
+  "description": {
+   "hi": "सरकारी मुफ़्त कंडोम आशा और स्वास्थ्य केंद्रों पर मिलते हैं। कंडोम का सही इस्तेमाल और फट जाए तो क्या करें।",
+   "en": "Free government condoms are available from ASHA workers and health centres. How to use a condom correctly, and what to do if it breaks."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "सरकारी मुफ़्त कंडोम कहाँ मिलें, सही इस्तेमाल | विकल्प",
+     "description": "सरकारी मुफ़्त कंडोम आशा और स्वास्थ्य केंद्रों पर मिलते हैं। कंडोम का सही इस्तेमाल और फट जाए तो क्या करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या कंडोम से संक्रमण होता है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, यह संक्रमण से बचाता है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "मुफ़्त कंडोम कहाँ मिलेंगे?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "अपनी आशा कार्यकर्ता या नज़दीकी सरकारी स्वास्थ्य केंद्र से।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या कंडोम असफल हो सकता है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ग़लत इस्तेमाल से फट सकता है; ऊपर दिया तरीका अपनाएँ।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/aapatkalin-goli",
+  "key": "garbhnirodh-ke-saadhan__aapatkalin-goli",
+  "no": "4.6",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "आपातकालीन गर्भनिरोधक गोली (72 घंटे): कब लें | विकल्प",
+   "en": "Emergency contraceptive pill (72 hours tablet) | Vikalp"
+  },
+  "description": {
+   "hi": "आपातकालीन गर्भनिरोधक गोली असुरक्षित संबंध के 72 घंटे के अंदर लें। कब लें, कब नहीं, और 72 घंटे बीत जाएँ तो क्या करें।",
+   "en": "Take the emergency contraceptive pill within 72 hours of unprotected intercourse. When to take it, when not to, and what to do after 72 hours."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "आपातकालीन गर्भनिरोधक गोली (72 घंटे): कब लें | विकल्प",
+     "description": "आपातकालीन गर्भनिरोधक गोली असुरक्षित संबंध के 72 घंटे के अंदर लें। कब लें, कब नहीं, और 72 घंटे बीत जाएँ तो क्या करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या आपातकालीन गोली और माला-एन एक जैसी हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। आपातकालीन गोली सिर्फ़ आपात स्थिति में एक बार ली जाती है। माला-एन को रोज़ाना लेना होता है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या इससे बाद में माँ बनने में दिक्कत होती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "यह कहाँ मिलेगी?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "आशा, सरकारी केंद्र (मुफ़्त), या दवा की दुकान।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/paramparik-tarike",
+  "key": "garbhnirodh-ke-saadhan__paramparik-tarike",
+  "no": "4.7",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "सेफ़ डेज़ और पुल-आउट तरीका: क्या प्रेगनेंसी रुकती है? | विकल्प",
+   "en": "Safe days and the pull out method: reliable? | Vikalp"
+  },
+  "description": {
+   "hi": "सेफ़ डेज़ और पुल-आउट (विड्रॉल) तरीका कितना भरोसेमंद है? पारंपरिक तरीकों का सच और असरदार साधनों का चार्ट।",
+   "en": "How reliable are safe days and the pull-out (withdrawal) method? The facts on traditional methods, with an effectiveness chart."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "सेफ़ डेज़ और पुल-आउट तरीका: क्या प्रेगनेंसी रुकती है? | विकल्प",
+     "description": "सेफ़ डेज़ और पुल-आउट (विड्रॉल) तरीका कितना भरोसेमंद है? पारंपरिक तरीकों का सच और असरदार साधनों का चार्ट।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या प्रेगनेंसी के सेफ़ डेज़ पक्के होते हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, माहवारी चक्र हर महीने बदल सकता है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या पुल आउट मेथड से प्रेगनेंसी रुक जाती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हर बार नहीं; इसकी विफलता दर काफ़ी ज़्यादा है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "गलती हो जाए तो क्या करें?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "72 घंटे के अंदर आपातकालीन गर्भनिरोधक गोली लें।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/pareshani-ho-to",
+  "key": "garbhnirodh-ke-saadhan__pareshani-ho-to",
+  "no": "4.8",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "गर्भनिरोधक साधनों के साइड इफ़ेक्ट: कब डॉक्टर दिखाएँ",
+   "en": "Side effects: IUCD/Copper T, Antara, Mala-N, Chhaya | Vikalp"
+  },
+  "description": {
+   "hi": "IUCD/कॉपर-टी, अंतरा, माला-एन और छाया के साइड इफ़ेक्ट: क्या सामान्य है और कब स्वास्थ्यकर्मी से मिलें। साधन अपने आप बंद न करें।",
+   "en": "Side effects of the IUCD/Copper T, Antara, Mala-N and Chhaya: what is normal and when to see a health worker. Do not stop a method on your own."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "गर्भनिरोधक साधनों के साइड इफ़ेक्ट: कब डॉक्टर दिखाएँ",
+     "description": "IUCD/कॉपर-टी, अंतरा, माला-एन और छाया के साइड इफ़ेक्ट: क्या सामान्य है और कब स्वास्थ्यकर्मी से मिलें। साधन अपने आप बंद न करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "अंतरा से माहवारी बंद हो गई, क्या गर्भ है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "माहवारी बंद होना अपने-आप में गर्भ का प्रमाण नहीं; शक हो तो जाँच करवाएँ।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या साइड इफ़ेक्ट हों तो साधन बंद कर दूँ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, अपने आप बंद न करें; पहले स्वास्थ्यकर्मी से बात करें।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "मुझे कहाँ दिखाना चाहिए?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "आशा, एएनएम या नज़दीकी सरकारी स्वास्थ्य केंद्र।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/sathi-door-rehte-hon-to",
+  "key": "garbhnirodh-ke-saadhan__sathi-door-rehte-hon-to",
+  "no": "4.9",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "पति बाहर रहते हों तो क्या गर्भनिरोध अपनाने की ज़रूरत है? | विकल्प",
+   "en": "Contraception when your husband lives away | Vikalp"
+  },
+  "description": {
+   "hi": "पति बाहर रहते हों या कभी-कभी मिलते हों, तब भी एक बार में गर्भ ठहर सकता है। कंडोम, गोली या IUCD/कॉपर-टी कैसे इस्तेमाल करें।",
+   "en": "A single occurrence of sexual intercourse can lead to pregnancy. How to use condoms, pills or an IUCD/Copper T when your husband lives away."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "पति बाहर रहते हों तो क्या गर्भनिरोध अपनाने की ज़रूरत है? | विकल्प",
+     "description": "पति बाहर रहते हों या कभी-कभी मिलते हों, तब भी एक बार में गर्भ ठहर सकता है। कंडोम, गोली या IUCD/कॉपर-टी कैसे इस्तेमाल करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "पति के आने से एक दिन पहले गोली शुरू कर लूँ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं; गोली माहवारी चक्र की शुरुआत में शुरू होती है और नियमित लेनी होती है। तब तक कंडोम इस्तेमाल करें।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या अंतरा सही रहेगा?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "कभी-कभी मिलने वाले दंपतियों के लिए नहीं है; कभी-कभी संभोग करने वाले दंपतियों के लिए गोली, कंडोम या IUCD/कॉपर-टी बेहतर हैं।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या आपातकालीन गोली हर बार ले सकते हैं?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं; बार-बार लेने से इसकी विफलता दर बढ़ती है और माहवारी चक्र भी अनियमित हो सकता है।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/saadhan-tulna",
+  "key": "saadhan-tulna",
+  "no": "5",
+  "bodyClass": "",
+  "tool": "compare",
+  "title": {
+   "hi": "आपके लिए बेस्ट गर्भनिरोधक: तुलना करें | विकल्प",
+   "en": "The best contraception for you | Vikalp"
+  },
+  "description": {
+   "hi": "कौन सा गर्भनिरोधक आपके लिए बेस्ट है? कोई भी 2 साधन चुनें और तुलना करें: असर, कितने समय तक, हॉर्मोन, और कहाँ मिलेगा।",
+   "en": "Which contraception is best for you? Pick any 2 methods and compare effectiveness, duration, hormones and where to get them."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "WebApplication",
+   "name": "आपके लिए बेस्ट गर्भनिरोधक: तुलना करें | विकल्प",
+   "applicationCategory": "HealthApplication",
+   "inLanguage": "hi"
+  }
+ },
+ {
+  "route": "/sach-ya-suni-sunayi",
+  "key": "sach-ya-suni-sunayi",
+  "no": "6",
+  "bodyClass": "gm gpage",
+  "tool": "game",
+  "title": {
+   "hi": "सच या सुनी-सुनाई? गर्भनिरोध पर क्विज़ खेलें | विकल्प",
+   "en": "Myth or fact? A 2-minute contraception quiz | Vikalp"
+  },
+  "description": {
+   "hi": "12 बातें जो लोग गर्भनिरोध के बारे में कहते हैं। पहचानिए क्या सच है और क्या सुनी-सुनाई। 2 मिनट, कोई लॉगिन नहीं।",
+   "en": "12 things people say about contraception. Spot the facts from the hearsay. 2 minutes, no login."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Quiz",
+   "name": "सच या सुनी-सुनाई? गर्भनिरोध पर क्विज़ खेलें | विकल्प",
+   "about": "Contraception myths and facts",
+   "inLanguage": "hi"
+  }
+ },
+ {
+  "route": "/sach-aur-mithak",
+  "key": "sach-aur-mithak",
+  "no": "7",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "प्रेगनेंसी रोकने के घरेलू उपाय: सच क्या है? | विकल्प",
+   "en": "Home remedies to prevent pregnancy: myths and facts | Vikalp"
+  },
+  "description": {
+   "hi": "क्या हल्दी या घरेलू उपाय से प्रेगनेंसी रुकती है? गर्भनिरोधक साधनों से जुड़े 30 मिथक और उनका सच।",
+   "en": "Can turmeric or home remedies prevent pregnancy? 30 myths about contraceptive methods, and the facts."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "MedicalWebPage",
+   "name": "प्रेगनेंसी रोकने के घरेलू उपाय: सच क्या है? | विकल्प",
+   "description": "क्या हल्दी या घरेलू उपाय से प्रेगनेंसी रुकती है? गर्भनिरोधक साधनों से जुड़े 30 मिथक और उनका सच।",
+   "inLanguage": "hi"
+  }
+ },
+ {
+  "route": "/saath-milkar-faisla",
+  "key": "saath-milkar-faisla",
+  "no": "8",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "पत्नी को प्रेगनेंट होने से कैसे बचाएँ? पुरुषों के लिए",
+   "en": "For couples: how husbands can help prevent pregnancy | Vikalp"
+  },
+  "description": {
+   "hi": "पत्नी को अनचाहे गर्भ से कैसे बचाएँ? पुरुष क्या कर सकते हैं, और घर में बच्चे की बात कैसे करें।",
+   "en": "How a man can help prevent an unwanted pregnancy, and how couples can talk about children at home."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "पत्नी को प्रेगनेंट होने से कैसे बचाएँ? पुरुषों के लिए",
+     "description": "पत्नी को अनचाहे गर्भ से कैसे बचाएँ? पुरुष क्या कर सकते हैं, और घर में बच्चे की बात कैसे करें।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "क्या कंडोम से पति की ताक़त कम होती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "क्या पत्नी अकेले जाकर साधन ले सकती है?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, यह उसका अधिकार है।"
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "परिवार जल्दी बच्चा चाहे तो?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\"पहला बच्चा कब?\" पेज साथ में पढ़ें।"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/sawal-jawab",
+  "key": "sawal-jawab",
+  "no": "9",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "प्रेगनेंसी रोकने के लिए क्या करना चाहिए? सवाल-जवाब",
+   "en": "Contraception FAQs: your questions answered | Vikalp"
+  },
+  "description": {
+   "hi": "प्रेगनेंसी रोकने के लिए क्या करना चाहिए? अंतरा, छाया, माला-एन, IUCD/कॉपर-टी, कंडोम और आपातकालीन गोली पर 44 सवालों के सीधे जवाब।",
+   "en": "What should you do to prevent pregnancy? Straight answers to 44 questions on Antara, Chhaya, Mala-N, IUCD/Copper T, condoms and the emergency pill."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "शादी के कितने समय बाद बच्चा होना चाहिए?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "पहली गर्भावस्था के लिए महिला की उम्र कम से कम 20 वर्ष होनी चाहिए।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "कम उम्र में गर्भधारण करने के क्या खतरे हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "कम उम्र में गर्भधारण करने से माँ और बच्चा दोनों की सेहत को खतरा हो सकता है, जैसे माँ को खून की कमी व कमजोरी, कम वजन का बच्चा होना व, प्रसव के समय जटिलताएं हो सकती हैं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "दो बच्चों के बीच कितना अंतर होना चाहिए?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "दो बच्चों के बीच में कम से कम 3 साल का अंतर होना चाहिए। इससे माँ की सेहत सुधरती है, पहले बच्चे का बेहतर पालन-पोषण होता है और आने वाला बच्चा भी स्वस्थ पैदा होता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या सभी गर्भनिरोधक साधन सुरक्षित होते हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, सभी आधुनिक गर्भनिरोधक साधन अगर सही सलाह और तरीके से इस्तेमाल किये जाए तो सुरक्षित व असरदार होते हैं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या गर्भनिरोधक लेने से बाँझपन हो सकता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं। अस्थाई गर्भनिरोधक साधन बंद करने के बाद महिला की प्रजनन क्षमता लौट आती है और वह दोबारा गर्भवती हो सकती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या महिला अकेले आकर गर्भनिरोधक ले सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, महिला अकेले आकर गर्भनिरोधक ले सकती है, यह उसका अधिकार है। उसे साधन लेने के लिए किसी की भी अनुमति की जरूरत नहीं है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "सबसे आसान गर्भनिरोधक कौन सा है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "सभी साधन सुरक्षित व इस्तेमाल में आसान हैं जैसे कंडोम, गोलियाँ, अंतरा, छाया व IUCD। जो आपको पसंद हो व सुविधा लगे, वो अपनाएँ।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अंतरा सुई क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "यह एक हॉर्मोन युक्त गर्भनिरोधक सुई है जो हर 3 महीने में लगायी जाती है और अनचाहे गर्भ से बचाती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "इसे कब लगवा सकते हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "माहवारी के पहले 7 दिनों में, गर्भपात के 7 दिन में, डिलीवरी के 6 हफ्ते बाद, या जब यह निश्चित हो कि महिला गर्भवती नहीं है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इससे माहवारी रुक जाती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, कुछ महिलाओं में माहवारी कम या बंद हो सकती है – यह सामान्य है, जब सुई लेना बंद करते हैं तो माहवारी लौट आती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या छोटे बच्चे की माँ इसे ले सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, डिलीवरी के 6 सप्ताह बाद अंतरा लगवाया जा सकता है । इससे दूध पर असर नहीं होता।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या नवविवाहित महिलाएं अंतरा ले सकती हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, अगर वे फिलहाल बच्चा नहीं चाहतीं, तो अंतरा एक अच्छा विकल्प है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या अंतरा से बच्चेदानी को नुकसान होता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं, अंतरा सुई लगवाने से बच्चेदानी को नुकसान नहीं होता। डॉक्टर की सलाह से सही समय पर लगवाने पर यह सुरक्षित है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अंतरा सुई लगने के बाद माहवारी ज़्यादा क्यों आती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अंतरा सुई से अधिकतर महिलाओं की माहवारी में बदलाव होते हैं जैसे कि सामान्य से अधिक दिन रक्तस्राव, दो माहवारी के बीच दाग लगना। शुरू-शुरू में ब्लीडिंग अधिक होना अंतरा सुई में मौजूद हॉर्मोन प्रोजेस्टीन के प्रभाव के कारण होता है परन्तु कुछ माह में खून जाना कम हो जाता है और माहवारी बंद भी हो सकती है। यदि खून लगातार, ज़्यादा जा रहा हो तो स्वास्थ्य केंद्र पर संपर्क करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अंतरा सुई लगने के कितने दिनों बाद काम करने लगती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अंतरा सुई लगने के बाद लगभग 5 से 7 दिनों में काम करने लगती है परंतु सही समय पर शुरु करना बहुत जरूरी है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अंतरा सुई लगवाने के बाद माहवारी आनी क्यों बंद हो जाती है? क्या इससे कोई परेशानी हो सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अंतरा सुई में हार्मोन प्रोजेस्टीन होता है। यह हार्मोन महिला के अंडाशय में अंडा बनने की प्रक्रिया को रोक देता है और गर्भाशय की आंतरिक परत को पतला कर देता है और इसके प्रभाव से माहवारी आनी बंद हो जाती है। माहवारी नहीं आना सामान्य है और इससे कोई परेशानी नहीं होती है बल्कि यह महिलाओं के स्वास्थ्य के लिए लाभदायक है, क्योंकि इससे माहवारी में जाने वाले रक्त की बचत होती है और यह खून की कमी को कम करता है। सुई बंद करने के कुछ महीनों मे माहवारी वापस शुरू हो जाती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अगर महिला बच्चे को दूध पिला रही है, तो क्या वह अंतरा सुई ले सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। बच्चे की उम्र डेढ़ माह होने के बाद, जब यह सुनिश्चित हो की महिला गर्भवती नहीं है, महिला कभी भी अंतरा सुई लगवा सकती है। इससे माँ के दूध पर कोई प्रभाव नहीं पड़ता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अंतरा सुई कहां मिलेगी और इसकी कीमत कितनी है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अंतरा सुई सभी सरकारी स्वास्थ्य केंद्रों पर नि:शुल्क लगायी जाती है। पहली सुई हमेशा डॉक्टर की देख-रेख में ही लगवानी चाहिये। प्राइवेट क्लिनिक या अस्पतालों में इसका शुल्क देना होता है और वह अलग-अलग जगह भिन्न हो सकता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या अंतरा सुई थाईराइड के मरीज़ को दी जा सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। अंतरा सुई थाईराइड मरीज़ को दी जा सकती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या अंतरा सुई, 6 डोज के बाद, लेना बंद करवा देना चाहिए?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं। जब तक महिला गर्भनिरोधन चाहती है, तब तक वह अंतरा सुई इस्तेमाल कर सकती है परंतु यदि उनके स्वास्थ्य में कोई बदलाव आता है या उन्हें कोई बीमारी हो जाती है तो अगली डोज़ लेने से पहले डॉक्टर से ज़रूर संपर्क करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "छाया गोली क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "यह हॉर्मोन रहित गर्भनिरोधक गोली है जिसे महिला द्वारा लिया जाता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "इसे कैसे लेना चाहिए?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "छाया गोलियाँ, पहले 3 महीने में नियत किये गए हफ्ते में 2 दिन और चौथे महीने से नियत किये गए हफ्ते में 1 दिन लेनी होती हैं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अगर गोली लेना भूल जाएं तो क्या करें?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "जैसे ही याद आए, तुरंत 1 गोली लें और अपने सेवा प्रदाता से संपर्क करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या छाया गोली के कोई साइड इफेक्ट हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "छाया गोली के बहुत कम साइड इफेक्ट हैं – जैसे माहवारी में थोड़ा बदलाव पर यह नुकसान नहीं करता।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "माला-एन क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "माला-एन हॉर्मोन युक्त रोज ली जाने वाली गर्भनिरोधक गोली है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "इसे कब से शुरू कर सकते हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "माहवारी के पहले दिन से या गर्भपात के 7 दिन के अंदर या डिलीवरी के बाद 6 महीने बाद शुरू कर सकते हैं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इसे रोज़ लेना ज़रूरी है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, इन्हें हर रोज़ लेना ज़रूरी है, एक भी दिन न छोड़ें। एक पत्ता खत्म होते ही तुरंत अगला पत्ता शुरू करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "अगर गोली खाना भूल जाएं तो?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "जैसे ही याद आए, तुरंत 1 गोली लें और अपने सेवा प्रदाता से संपर्क करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इससे मोटापा या बच्चेदानी को नुकसान होता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं, इससे मोटापा या बच्चेदानी को नुकसान नहीं होता। कुछ महिलाओं का थोड़ा वजन बढ़ सकता है, लेकिन यह खतरनाक नहीं है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या माला-एन गोली थायराइड के मरीज़ को दी जा सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। माला-एन गोली थायराइड के मरीज़ को दी जा सकती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "IUCD क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "यह बच्चेदानी में लगाया जाने वाला एक छोटा यंत्र है जो 5–10 साल तक गर्भ ठहरने से बचाता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इसे कभी भी लगवा सकते हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, डिलीवरी के तुरंत बाद, गर्भपात के बाद या माहवारी के दौरान लगवा सकते हैं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इससे संक्रमण या दर्द होता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "शुरू में हल्का दर्द या ज़्यादा खून जा सकता है, लेकिन यह 2-3 महीने में ठीक हो जाता है। इससे संक्रमण नहीं होता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या यह अपने आप निकल सकती है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अगर सही से लगा हो तो नहीं। अगर कोई असुविधा हो तो तुरंत डॉक्टर को दिखाएं।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इससे वजन या सफेद पानी बढ़ता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं, इसका वजन पर कोई असर नहीं होता और न ही यह सफेद पानी का कारण होती है परंतु सफेद पानी की वजह कुछ और हो सकती है और ऐसे में तुरंत सेवाप्रदाता से संपर्क करें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "कंडोम क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "यह एक पतला रबर का खोल होता है जो पुरुष के उत्तेजित लिंग पर पहनते हैं। यह अनचाहे गर्भ और यौन संक्रमण से बचाव करता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "कंडोम का उपयोग कैसे करें?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "उत्तेजित लिंग पर पहनें, हर बार नया कंडोम लें, सही तरीके से पहनें और इस्तेमाल के बाद टिशू में लपेट कर कचरे में फेंकें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या कंडोम फेल या असफल हो सकता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "अगर सही तरीके से इस्तेमाल न किया जाए तो कंडोम फट सकता है। ऐसी स्थिति में 72 घंटे के भीतर आपातकालीन गोली लें।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "कंडोम के उपयोग से क्या संक्रमण से भी बचा जा सकता है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ, कंडोम HIV/AIDS और अन्य यौन रोगों से भी बचाव करता है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ईज़ी गोली क्या है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "यह एक आपातकालीन गर्भनिरोधक गोली है जो असुरक्षित संबंध के 72 घंटे के भीतर ली जाती है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या यह नियमित साधन है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं, यह सिर्फ आपातकाल के लिए है – बार-बार नहीं लेनी चाहिए।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इसका गर्भपात से कोई संबंध है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "नहीं, यह गर्भ ठहरने से रोकती है। यह पहले से ठहरे गर्भ पर असर नहीं करती।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या इससे साइड इफेक्ट होते हैं?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हल्का सिरदर्द, पेट दर्द या माहवारी में बदलाव हो सकता है।"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "route": "/blog",
+  "key": "blog",
+  "no": "10",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "लेख: गर्भनिरोध पर सवाल और जवाब | विकल्प",
+   "en": "Articles: contraception questions answered | Vikalp"
+  },
+  "description": {
+   "hi": "गर्भनिरोध और परिवार नियोजन से जुड़े सवालों के सीधे और भरोसेमंद जवाब, आसान भाषा में।",
+   "en": "Straight, trustworthy answers on contraception and family planning, in simple language."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Blog",
+   "name": "लेख: गर्भनिरोध पर सवाल और जवाब | विकल्प",
+   "inLanguage": "hi"
+  }
+ },
+ {
+  "route": "/sakhi-helpline",
+  "key": "sakhi-helpline",
+  "no": "11",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "सखी हेल्पलाइन नंबर 1800 202 5862: परिवार नियोजन हेल्पलाइन",
+   "en": "Sakhi Helpline number: free family planning helpline | Vikalp"
+  },
+  "description": {
+   "hi": "सखी हेल्पलाइन नंबर 1800 202 5862: मुफ़्त, गोपनीय परिवार नियोजन हेल्पलाइन। सुबह 8 से रात 8 बजे तक, सातों दिन।",
+   "en": "Sakhi Helpline 1800 202 5862: a free, confidential family planning helpline number. 8 am to 8 pm, seven days a week."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "MedicalWebPage",
+     "name": "सखी हेल्पलाइन नंबर 1800 202 5862: परिवार नियोजन हेल्पलाइन",
+     "description": "सखी हेल्पलाइन नंबर 1800 202 5862: मुफ़्त, गोपनीय परिवार नियोजन हेल्पलाइन। सुबह 8 से रात 8 बजे तक, सातों दिन।",
+     "inLanguage": "hi"
+    },
+    {
+     "@type": "Organization",
+     "name": "Sakhi Helpline · Vikalp",
+     "telephone": "+91-1800-202-5862",
+     "areaServed": [
+      "Madhya Pradesh",
+      "Rajasthan"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "route": "/privacy-policy",
+  "key": "privacy-policy",
+  "no": "12",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "गोपनीयता नीति | विकल्प",
+   "en": "Privacy policy | Vikalp"
+  },
+  "description": {
+   "hi": "विकल्प वेबसाइट और सखी हेल्पलाइन की गोपनीयता नीति: हम कौन सा डेटा लेते हैं, क्यों, कुकीज़, आपके अधिकार और शिकायत अधिकारी।",
+   "en": "Privacy policy for the Vikalp website and Sakhi Helpline: what data we collect and why, cookies, your rights and the Grievance Officer."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "गोपनीयता नीति | विकल्प",
+   "description": "विकल्प वेबसाइट और सखी हेल्पलाइन की गोपनीयता नीति: हम कौन सा डेटा लेते हैं, क्यों, कुकीज़, आपके अधिकार और शिकायत अधिकारी।"
+  }
+ },
+ {
+  "route": "/blog/iucd-copper-t-lagwane-ka-sahi-samay",
+  "key": "blog__iucd-copper-t-lagwane-ka-sahi-samay",
+  "no": "a1",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "IUCD/कॉपर-टी लगवाने का सही समय कब है? | विकल्प",
+   "en": "When is the right time to get an IUCD/Copper T? | Vikalp"
+  },
+  "description": {
+   "hi": "IUCD/कॉपर-टी माहवारी शुरू होने के 12 दिन के अंदर, डिलीवरी के 48 घंटे के अंदर या 6 हफ़्ते बाद, और गर्भपात के बाद सेवा प्रदाता की जाँच से तुरंत भी लगवाई जा स",
+   "en": "An IUCD/Copper T can be inserted within 12 days of the start of a period, within 48 hours of delivery or after 6 weeks, and after an abortion, even immedia"
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "IUCD/कॉपर-टी लगवाने का सही समय कब है?",
+   "inLanguage": "hi",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Vikalp"
+   }
+  }
+ },
+ {
+  "route": "/blog/copper-t-ke-baad-pehle-3-mahine",
+  "key": "blog__copper-t-ke-baad-pehle-3-mahine",
+  "no": "a2",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "IUCD/कॉपर-टी लगवाने के बाद पहले 3 महीने: क्या सामान्य है, क्या नहीं | विकल्प",
+   "en": "The first 3 months after an IUCD/Copper T: what is normal and what is not | Vikalp"
+  },
+  "description": {
+   "hi": "IUCD/कॉपर-टी लगवाने के बाद शुरू के कुछ महीनों में माहवारी में ज़्यादा रक्तस्राव या पेट में ऐंठन हो सकती है। यह आमतौर पर कुछ समय में ठीक हो जाता है। तेज़ पे",
+   "en": "In the first few months after an IUCD/Copper T, periods may be heavier or there may be cramps. This usually settles with time. See a health worker if you h"
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "IUCD/कॉपर-टी लगवाने के बाद पहले 3 महीने: क्या सामान्य है, क्या नहीं",
+   "inLanguage": "hi",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Vikalp"
+   }
+  }
+ },
+ {
+  "route": "/blog/period-ke-baad-safe-days",
+  "key": "blog__period-ke-baad-safe-days",
+  "no": "a4",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "पीरियड के बाद सेफ़ डेज़: क्या वे सच में सेफ़ होते हैं? | विकल्प",
+   "en": "Safe days after your period: are they really safe? | Vikalp"
+  },
+  "description": {
+   "hi": "नहीं। माहवारी चक्र आगे-पीछे होता रहता है, इसलिए किसी भी दिन गर्भ ठहर सकता है, पीरियड के तुरंत बाद भी। सेफ़ डेज़ तरीका अपनाने वाले हर 100 दंपतियों में से 10",
+   "en": "No. The menstrual cycle keeps shifting, so pregnancy can happen on any day, even right after a period. Among every 100 couples using the safe days method, "
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "पीरियड के बाद सेफ़ डेज़: क्या वे सच में सेफ़ होते हैं?",
+   "inLanguage": "hi",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Vikalp"
+   }
+  }
+ },
+ {
+  "route": "/blog/72-ghante-beet-gaye-to",
+  "key": "blog__72-ghante-beet-gaye-to",
+  "no": "a5",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "72 घंटे बीत गए तो क्या करें? | विकल्प",
+   "en": "What to do if 72 hours have passed | Vikalp"
+  },
+  "description": {
+   "hi": "आपातकालीन गोली असुरक्षित संबंध के 72 घंटे के अंदर लेनी होती है। 72 घंटे बीत गए हों तो तुरंत सेवा प्रदाता से मिलें या सखी हेल्पलाइन पर बात करें। असुरक्षित स",
+   "en": "The emergency pill has to be taken within 72 hours of unprotected intercourse. If 72 hours have passed, see a healthcare provider or call the Sakhi Helplin"
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "72 घंटे बीत गए तो क्या करें?",
+   "inLanguage": "hi",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Vikalp"
+   }
+  }
+ },
+ {
+  "route": "/garbhnirodh-ke-saadhan/nasbandi",
+  "key": "garbhnirodh-ke-saadhan__nasbandi",
+  "no": "ns",
+  "bodyClass": "",
+  "tool": null,
+  "title": {
+   "hi": "नसबंदी: महिला और पुरुष नसबंदी की जानकारी | विकल्प",
+   "en": "Sterilisation: female and male | Vikalp"
+  },
+  "description": {
+   "hi": "नसबंदी एक स्थाई साधन है। महिला और पुरुष नसबंदी, दोनों बहुत असरदार हैं और सभी सरकारी स्वास्थ्य केंद्रों पर मुफ़्त होती हैं।",
+   "en": "Sterilisation is a permanent method. Female and male sterilisation are both very effective and free at all government health centres."
+  },
+  "jsonLd": {
+   "@context": "https://schema.org",
+   "@type": "MedicalWebPage",
+   "name": "नसबंदी",
+   "inLanguage": "hi"
+  }
+ }
+]
