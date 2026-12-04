@@ -1,4 +1,4 @@
-/** Stylesheets and font preloads shared by both language layouts */
+/** Stylesheets, font preloads, and Google Tag Manager shared by both language layouts */
 export default function SiteHead() {
   return (
     <>
@@ -8,6 +8,15 @@ export default function SiteHead() {
       <link rel="stylesheet" href="/assets/css/vikalp.css" />
       <link rel="stylesheet" href="/assets/css/consent.css" />
       <link rel="stylesheet" href="/assets/css/site-fixes.css" />
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});`,
+        }}
+      />
+      <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PWBP66V3" />
     </>
   );
 }

@@ -84,16 +84,55 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const { start, end } = range(month);
 
   if (!ga4Configured()) {
+    const envGtm = process.env.NEXT_PUBLIC_GTM_ID;
+    const envGa4 = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID;
     return (
-      <>
-        
-        <div className="pg">
-          <h1>Tool funnels</h1>
+      <div className="pg">
+        <h1>Tool funnels &amp; Analytics</h1>
+        <p className="sub">Site tracking tag status and Google Analytics links.</p>
+
+        <section className="card">
+          <div className="row-h">
+            <h2>Active tracking tag</h2>
+            <span className="pill live">Live in &lt;head&gt;</span>
+          </div>
+          <table className="list">
+            <tbody>
+              <tr>
+                <td><b>Google Tag Manager</b></td>
+                <td><code>GTM-PWBP66V3</code></td>
+                <td><span className="pill live">Installed on all pages</span></td>
+              </tr>
+              {envGtm && envGtm !== 'GTM-PWBP66V3' && (
+                <tr>
+                  <td><b>NEXT_PUBLIC_GTM_ID</b></td>
+                  <td><code>{envGtm}</code></td>
+                  <td><span className="pill">Env override</span></td>
+                </tr>
+              )}
+              {envGa4 && (
+                <tr>
+                  <td><b>NEXT_PUBLIC_GA4_MEASUREMENT_ID</b></td>
+                  <td><code>{envGa4}</code></td>
+                  <td><span className="pill">Fallback</span></td>
+                </tr>
+              )}
+            </tbody>
+          </table>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 14 }}>
+            <a className="b dark" href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">Open Google Analytics ↗</a>
+            <a className="b ghost" href="https://tagmanager.google.com/" target="_blank" rel="noopener noreferrer">Open Google Tag Manager ↗</a>
+          </div>
+          <p className="note">Page views, tool funnels (<code>tool_view</code>, <code>tool_start</code>, <code>method_select</code>, <code>card_answer</code>, <code>tool_complete</code>, <code>result_action</code>), and 30s/60s engagement events are pushed to <code>window.dataLayer</code> for <code>GTM-PWBP66V3</code>. View live reports directly in Google Analytics.</p>
+        </section>
+
+        <section className="card" style={{ marginTop: 20 }}>
+          <h2>In-dashboard GA4 Data API reports (optional)</h2>
           <div className="flag">GA4 is not connected yet</div>
-          <p>Set <code>GA4_PROPERTY_ID</code> and <code>GA4_SERVICE_ACCOUNT_JSON</code> in the hosting environment, then reload. Steps are in <code>analytics/README.md</code>.</p>
+          <p>To display the funnel tables directly inside this page as well, set <code>GA4_PROPERTY_ID</code> and <code>GA4_SERVICE_ACCOUNT_JSON</code> in the hosting environment, then reload. Steps are in <code>analytics/README.md</code>.</p>
           <p className="note">The game benchmark settings work without GA4 (enter numbers by hand).</p>
-        </div>
-      </>
+        </section>
+      </div>
     );
   }
 

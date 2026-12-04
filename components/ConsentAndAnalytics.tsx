@@ -35,10 +35,15 @@ function applyConsent(c: ConsentChoice) {
 
   if (!c.analytics) clearCookies(/^_ga/);
   if (!c.ads) clearCookies(/^(_fbp|_fbc|_gcl)/);
-  if (loaded || (!c.analytics && !c.ads) || (!GTM_ID && !GA4_ID)) return;
+  if (loaded || (!c.analytics && !c.ads)) return;
+
+  const hasHeadGtm = !!document.querySelector('script[src*="googletagmanager.com/gtm.js?id=GTM-PWBP66V3"]');
+  if (!GTM_ID && !GA4_ID && !hasHeadGtm) return;
 
   loaded = true;
   w.gtag('consent', 'default', consentState(c));
+  if (hasHeadGtm && (!GTM_ID || GTM_ID === 'GTM-PWBP66V3')) return;
+
   const s = document.createElement('script');
   s.async = true;
   if (GTM_ID) {
