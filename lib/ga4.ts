@@ -200,3 +200,20 @@ export function ga4Error(e: unknown) {
     return 'The service account cannot read this GA4 property. Add its email as a Viewer under GA4 Admin → Property access management. Details: ' + m;
   return m || 'Unknown GA4 API error';
 }
+
+const REQUIRED_CUSTOM_DIMS = [
+  'tool_name', 'placement', 'filter', 'method', 'slot',
+  'method_pair', 'action', 'card_no', 'card_id', 'is_correct', 'score',
+];
+
+/** Checks which required event-scoped custom dimensions are missing on the GA4 property */
+export async function missingCustomDimensions(): Promise<string[] | null> {
+  try {
+    const prop = (process.env.GA4_PROPERTY_ID || '').trim();
+    const [meta] = await getClient().getMetadata({ name: `properties/${prop}/metadata` });
+    const have = new Set((meta.dimensions || []).map((d) => d.apiName).filter(Boolean));
+    return REQUIRED_CUSTOM_DIMS.filter((k) => !have.has('customEvent:' + k));
+  } catch {
+    return null;
+  }
+}

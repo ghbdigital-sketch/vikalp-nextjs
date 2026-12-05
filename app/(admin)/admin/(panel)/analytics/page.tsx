@@ -1,4 +1,4 @@
-import { ga4Configured, ga4Status, toolFunnels, mythTrend, pageEngagement, ga4Error, type Step } from '@/lib/ga4';
+import { ga4Configured, ga4Status, missingCustomDimensions, toolFunnels, mythTrend, pageEngagement, ga4Error, type Step } from '@/lib/ga4';
 
 export const dynamic = 'force-dynamic';
 
@@ -166,6 +166,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   else errors.push('Myth trend: ' + ga4Error(tRes.reason));
   if (eRes.status === 'fulfilled') engaged = eRes.value;
   else errors.push('Page engagement: ' + ga4Error(eRes.reason));
+  const missingDims = (fRes.status === 'rejected' || tRes.status === 'rejected') ? await missingCustomDimensions() : null;
   const error = errors.join('\n');
 
   return (
@@ -183,7 +184,18 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           <button className="b">Show</button>
           <span className="note">{start} to {end}. GA4 data can lag by up to 24–48 hours.</span>
         </form>
-        {error && <div className="err">{error}</div>}
+        {error && (
+          <div className="err">
+            {error}
+            {missingDims && missingDims.length > 0 && (
+              <div style={{ marginTop: 8 }}>
+                <strong>Missing GA4 Event-scoped Custom Dimensions:</strong> <code>{missingDims.join(', ')}</code>
+                <br />
+                Create them in GA4 → Admin → Data display → Custom definitions (Scope: <b>Event</b>, Event parameter = exact name above).
+              </div>
+            )}
+          </div>
+        )}
         {data && (
           <>
             <div className="two">
