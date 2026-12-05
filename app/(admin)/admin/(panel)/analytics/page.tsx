@@ -1,4 +1,4 @@
-import { ga4Configured, toolFunnels, mythTrend, pageEngagement, ga4Error, type Step } from '@/lib/ga4';
+import { ga4Configured, ga4Status, toolFunnels, mythTrend, pageEngagement, ga4Error, type Step } from '@/lib/ga4';
 
 export const dynamic = 'force-dynamic';
 
@@ -86,6 +86,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   if (!ga4Configured()) {
     const envGtm = process.env.NEXT_PUBLIC_GTM_ID;
     const envGa4 = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID;
+    const st = ga4Status();
     return (
       <div className="pg">
         <h1>Tool funnels &amp; Analytics</h1>
@@ -129,6 +130,24 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <section className="card" style={{ marginTop: 20 }}>
           <h2>In-dashboard GA4 Data API reports (optional)</h2>
           <div className="flag">GA4 is not connected yet</div>
+          <table className="list" style={{ marginTop: 10, marginBottom: 12 }}>
+            <tbody>
+              <tr>
+                <td><code>GA4_PROPERTY_ID</code></td>
+                <td><span className={st.hasPropertyId ? 'pill live' : 'pill dirty'}>{st.hasPropertyId ? 'Set' : 'Missing'}</span></td>
+              </tr>
+              <tr>
+                <td><code>GA4_SERVICE_ACCOUNT_JSON</code></td>
+                <td><span className={st.hasServiceAccountJson ? 'pill live' : 'pill dirty'}>{st.hasServiceAccountJson ? 'Set' : 'Missing'}</span></td>
+              </tr>
+              {st.hasServiceAccountJson && (
+                <tr>
+                  <td><b>Service account JSON parse</b></td>
+                  <td><span className={st.jsonValid ? 'pill live' : 'pill dirty'}>{st.jsonValid ? 'Valid' : 'Invalid'}</span></td>
+                </tr>
+              )}
+            </tbody>
+          </table>
           <p>To display the funnel tables directly inside this page as well, set <code>GA4_PROPERTY_ID</code> and <code>GA4_SERVICE_ACCOUNT_JSON</code> in the hosting environment, then reload. Steps are in <code>analytics/README.md</code>.</p>
           <p className="note">The game benchmark settings work without GA4 (enter numbers by hand).</p>
         </section>

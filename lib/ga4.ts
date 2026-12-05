@@ -10,7 +10,25 @@ import compareData from '@/content/compare-data.json';
  * registered as event-scoped custom dimensions (see analytics/README.md).
  */
 
-export const ga4Configured = () => !!(process.env.GA4_PROPERTY_ID && process.env.GA4_SERVICE_ACCOUNT_JSON);
+export const ga4Configured = () => !!((process.env.GA4_PROPERTY_ID || '').trim() && (process.env.GA4_SERVICE_ACCOUNT_JSON || '').trim());
+
+/** Non-secret diagnostic flags for the admin analytics page */
+export function ga4Status() {
+  const hasPropertyId = !!(process.env.GA4_PROPERTY_ID || '').trim();
+  const raw = (process.env.GA4_SERVICE_ACCOUNT_JSON || '').trim();
+  const hasServiceAccountJson = !!raw;
+  let jsonValid = false;
+  if (raw) {
+    try {
+      const decoded = raw.startsWith('{') ? raw : Buffer.from(raw, 'base64').toString('utf8');
+      const parsed = JSON.parse(decoded);
+      jsonValid = !!(parsed && typeof parsed.client_email === 'string' && typeof parsed.private_key === 'string');
+    } catch {
+      jsonValid = false;
+    }
+  }
+  return { hasPropertyId, hasServiceAccountJson, jsonValid };
+}
 
 let client: BetaAnalyticsDataClient | null = null;
 function getClient() {
@@ -34,7 +52,7 @@ async function report(start: string, end: string, dims: string[], where: Filter,
       : { fieldName: cd(k), stringFilter: { matchType: 'EXACT' as const, value: v } },
   }));
   const [res] = await getClient().runReport({
-    property: 'properties/' + process.env.GA4_PROPERTY_ID,
+    property: 'properties/' + (process.env.GA4_PROPERTY_ID || '').trim(),
     dateRanges: [{ startDate: start, endDate: end }],
     dimensions: dims.map((name) => ({ name: cd(name) })),
     metrics: [{ name: 'eventCount' }],
@@ -130,7 +148,7 @@ export async function toolFunnels(start: string, end: string) {
 /** Phase II SOW: users spending 30s+ / 60s+ on each page (visible time), vs page views */
 export async function pageEngagement(start: string, end: string) {
   const [res] = await getClient().runReport({
-    property: 'properties/' + process.env.GA4_PROPERTY_ID,
+    property: 'properties/' + (process.env.GA4_PROPERTY_ID || '').trim(),
     dateRanges: [{ startDate: start, endDate: end }],
     dimensions: [{ name: 'pagePath' }, { name: 'eventName' }],
     metrics: [{ name: 'totalUsers' }],
