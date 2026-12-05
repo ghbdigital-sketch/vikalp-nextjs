@@ -185,10 +185,18 @@ export async function scoreSpread(start: string, end: string) {
 }
 
 export function ga4Error(e: unknown) {
-  const m = String((e as any)?.details || (e as any)?.message || e);
+  const err = e as any;
+  const extra: string[] = [];
+  if (err?.details) extra.push(String(err.details));
+  if (err?.note) extra.push(String(err.note));
+  if (Array.isArray(err?.statusDetails) && err.statusDetails.length) {
+    try { extra.push(JSON.stringify(err.statusDetails)); } catch {}
+  }
+  const msg = String(err?.message || e || '');
+  const m = [msg, ...extra].filter(Boolean).join(' — ');
   if (/not a valid dimension|customEvent/.test(m))
-    return 'GA4 does not recognise one of the tool parameters yet. Register the custom dimensions listed in analytics/README.md (they take up to 24-48 h to appear). Details: ' + m;
+    return 'GA4 does not recognise one of the tool parameters yet. Register the 14 custom dimensions listed in analytics/README.md (they take up to 24-48 h to appear). Details: ' + m;
   if (/PERMISSION_DENIED|permission/i.test(m))
     return 'The service account cannot read this GA4 property. Add its email as a Viewer under GA4 Admin → Property access management. Details: ' + m;
-  return m;
+  return m || 'Unknown GA4 API error';
 }

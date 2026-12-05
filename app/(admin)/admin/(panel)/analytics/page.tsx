@@ -158,12 +158,15 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   let data: Awaited<ReturnType<typeof toolFunnels>> | null = null;
   let trend: Awaited<ReturnType<typeof mythTrend>> | null = null;
   let engaged: Awaited<ReturnType<typeof pageEngagement>> = [];
-  let error = '';
-  try {
-    [data, trend, engaged] = await Promise.all([toolFunnels(start, end), mythTrend(6), pageEngagement(start, end)]);
-  } catch (e) {
-    error = ga4Error(e);
-  }
+  const errors: string[] = [];
+  const [fRes, tRes, eRes] = await Promise.allSettled([toolFunnels(start, end), mythTrend(6), pageEngagement(start, end)]);
+  if (fRes.status === 'fulfilled') data = fRes.value;
+  else errors.push('Tool funnels: ' + ga4Error(fRes.reason));
+  if (tRes.status === 'fulfilled') trend = tRes.value;
+  else errors.push('Myth trend: ' + ga4Error(tRes.reason));
+  if (eRes.status === 'fulfilled') engaged = eRes.value;
+  else errors.push('Page engagement: ' + ga4Error(eRes.reason));
+  const error = errors.join('\n');
 
   return (
     <>
@@ -229,25 +232,27 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                 </tbody>
               </table>
             </section>
-            <section className="card" style={{ marginTop: 20 }}>
-              <h2>Time on page</h2>
-              <p className="note" style={{ marginBottom: 10 }}>People who kept each page on screen for 30 and 60 seconds or more (time with the tab hidden is not counted). Only visitors who allowed analytics cookies.</p>
-              {engaged.length ? (
-                <table>
-                  <thead><tr><th>Page</th><th style={{ textAlign: 'right' }}>Users</th><th style={{ textAlign: 'right' }}>30s+</th><th style={{ textAlign: 'right' }}>% 30s+</th><th style={{ textAlign: 'right' }}>60s+</th><th style={{ textAlign: 'right' }}>% 60s+</th></tr></thead>
-                  <tbody>
-                    {engaged.map((r) => (
-                      <tr key={r.path}>
-                        <td>{r.path}</td><td className="n">{num(r.users)}</td>
-                        <td className="n">{num(r.u30)}</td><td className="n">{pct(r.users ? r.u30 / r.users : null)}</td>
-                        <td className="n">{num(r.u60)}</td><td className="n">{pct(r.users ? r.u60 / r.users : null)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              ) : <p className="note">No page data yet.</p>}
-            </section>
           </>
+        )}
+        {eRes.status === 'fulfilled' && (
+          <section className="card" style={{ marginTop: 20 }}>
+            <h2>Time on page</h2>
+            <p className="note" style={{ marginBottom: 10 }}>People who kept each page on screen for 30 and 60 seconds or more (time with the tab hidden is not counted). Only visitors who allowed analytics cookies.</p>
+            {engaged.length ? (
+              <table>
+                <thead><tr><th>Page</th><th style={{ textAlign: 'right' }}>Users</th><th style={{ textAlign: 'right' }}>30s+</th><th style={{ textAlign: 'right' }}>% 30s+</th><th style={{ textAlign: 'right' }}>60s+</th><th style={{ textAlign: 'right' }}>% 60s+</th></tr></thead>
+                <tbody>
+                  {engaged.map((r) => (
+                    <tr key={r.path}>
+                      <td>{r.path}</td><td className="n">{num(r.users)}</td>
+                      <td className="n">{num(r.u30)}</td><td className="n">{pct(r.users ? r.u30 / r.users : null)}</td>
+                      <td className="n">{num(r.u60)}</td><td className="n">{pct(r.users ? r.u60 / r.users : null)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : <p className="note">No page data yet.</p>}
+          </section>
         )}
       </div>
     </>
